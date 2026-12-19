@@ -1,0 +1,4 @@
+score,title,company,source,url,location,salary,posted_at,age_days,matched_keywords,tags
+42.18,Web Scraping & Lead Enrichment Specialist,Brightridge Realty,fixture,https://jobs.example.com/brightridge-scraping,Remote,$35/hr,2026-12-16T08:00:00Z,3.1,python; scraper; scraping,scraper; python; data cleaning
+37.47,Python Automation Engineer (Part-time),Northwind Logistics,fixture,https://jobs.example.com/northwind-python-automation,Remote,"$2,500/mo",2026-12-17T10:00:00Z,2.0,automation; python,python; automation; excel; api
+21.92,Landing Page Designer — Squarespace fixes,Cedar Ota Coffee,fixture,https://jobs.example.com/cedar-landing-page,United States,$400 fixed,2026-12-15T09:00:00Z,4.0,landing page,landing page; css; webflow

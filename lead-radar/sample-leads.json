@@ -1,0 +1,69 @@
+{
+  "count": 3,
+  "leads": [
+    {
+      "title": "Web Scraping & Lead Enrichment Specialist",
+      "company": "Brightridge Realty",
+      "url": "https://jobs.example.com/brightridge-scraping",
+      "source": "fixture",
+      "location": "Remote",
+      "salary": "$35/hr",
+      "tags": [
+        "scraper",
+        "python",
+        "data cleaning"
+      ],
+      "description": "Build a scraper for public listings and a weekly cleaned CSV report.",
+      "posted_at": "2026-12-16T08:00:00Z",
+      "score": 42.18,
+      "matched_keywords": [
+        "python",
+        "scraper",
+        "scraping"
+      ],
+      "age_days": 3.1
+    },
+    {
+      "title": "Python Automation Engineer (Part-time)",
+      "company": "Northwind Logistics",
+      "url": "https://jobs.example.com/northwind-python-automation",
+      "source": "fixture",
+      "location": "Remote",
+      "salary": "$2,500/mo",
+      "tags": [
+        "python",
+        "automation",
+        "excel",
+        "api"
+      ],
+      "description": "Automate weekly supplier reports, scrape portals, clean spreadsheets.",
+      "posted_at": "2026-12-17T10:00:00Z",
+      "score": 37.47,
+      "matched_keywords": [
+        "automation",
+        "python"
+      ],
+      "age_days": 2.0
+    },
+    {
+      "title": "Landing Page Designer — Squarespace fixes",
+      "company": "Cedar Ota Coffee",
+      "url": "https://jobs.example.com/cedar-landing-page",
+      "source": "fixture",
+      "location": "United States",
+      "salary": "$400 fixed",
+      "tags": [
+        "landing page",
+        "css",
+        "webflow"
+      ],
+      "description": "Fix a broken landing page, add booking form and mobile layout.",
+      "posted_at": "2026-12-15T09:00:00Z",
+      "score": 21.92,
+      "matched_keywords": [
+        "landing page"
+      ],
+      "age_days": 4.0
+    }
+  ]
+}

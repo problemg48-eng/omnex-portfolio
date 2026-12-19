@@ -1,0 +1,9 @@
+name,email,phone,plan,monthly_fee,city,notes
+Adaobi Okafor,adaobi.okafor@example.com,+234 801 555 0101,Premium,1200.50,Lagos,ok
+Chinedu Eze,chinedu.eze@example,0801-555-0102,Basic,500,Abuja,invalid email shape
+Chinedu Eze,chinedu.eze@example.com,0801-555-0102,Basic,500,Abuja,
+Ngozi Bello,ngozi.bello@example.com,+234 802 555 0103,,,,
+Musa Ibrahim,musa.ibrahim@example.com,8025550104,Premium,1200.50,Kano,follow up
+Grace Adeyemi,grace@example.com,+234 803 555 0105,Premium,1200.50,,renewal pending
+Grace Adeyemi,grace@example.com,+234 803 555 0105,Premium,1200.50,Lagos,renewal pending
+Tunde Bakare,tunde@example.com,0803-555-0106,Basic,500,Ibadan,

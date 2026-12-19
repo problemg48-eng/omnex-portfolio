@@ -1,0 +1,59 @@
+{
+  "listings": [
+    {
+      "title": "Python Automation Engineer (Part-time)",
+      "company": "Northwind Logistics",
+      "url": "https://jobs.example.com/northwind-python-automation",
+      "source": "fixture",
+      "location": "Remote",
+      "salary": "$2,500/mo",
+      "tags": ["python", "automation", "excel", "api"],
+      "description": "Automate weekly supplier reports, scrape portals, clean spreadsheets.",
+      "posted_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "Python Automation Engineer (Part-time)",
+      "company": "Northwind Logistics",
+      "url": "https://jobs.example.com/northwind-python-automation/?utm_source=feed",
+      "source": "fixture",
+      "location": "Remote",
+      "salary": "$2,500/mo",
+      "tags": ["python"],
+      "description": "duplicate with tracking parameter",
+      "posted_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "Landing Page Designer — Squarespace fixes",
+      "company": "Cedar Ota Coffee",
+      "url": "https://jobs.example.com/cedar-landing-page",
+      "source": "fixture",
+      "location": "United States",
+      "salary": "$400 fixed",
+      "tags": ["landing page", "css", "webflow"],
+      "description": "Fix a broken landing page, add booking form and mobile layout.",
+      "posted_at": "2026-12-15T09:00:00Z"
+    },
+    {
+      "title": "Data Entry Clerk",
+      "company": "Old Town Bakery",
+      "url": "https://jobs.example.com/old-town-data-entry",
+      "source": "fixture",
+      "location": "Onsite",
+      "salary": "",
+      "tags": ["data entry"],
+      "description": "Type paper invoices into spreadsheets.",
+      "posted_at": "2026-10-01T09:00:00Z"
+    },
+    {
+      "title": "Web Scraping & Lead Enrichment Specialist",
+      "company": "Brightridge Realty",
+      "url": "https://jobs.example.com/brightridge-scraping",
+      "source": "fixture",
+      "location": "Remote",
+      "salary": "$35/hr",
+      "tags": ["scraper", "python", "data cleaning"],
+      "description": "Build a scraper for public listings and a weekly cleaned CSV report.",
+      "posted_at": "2026-12-16T08:00:00Z"
+    }
+  ]
+}

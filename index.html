@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OMNEX — audits, landing pages & automation for small business</title>
+<meta name="description" content="Working, tested tools: single-page website audit, lead ranking, CSV data cleaning. Small-business automation built by OMNEX.">
+<style>
+  :root { color-scheme: light dark; --acc:#0a7c66; --bd:#8884; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 1.9rem; margin: .2em 0 .1em; letter-spacing:-.02em; }
+  .sub { color: #667; margin-bottom: 1.6em; }
+  .card { border:1px solid var(--bd); border-radius:14px; padding:18px 20px; margin:14px 0; }
+  .card h2 { margin:.1em 0 .35em; font-size:1.15rem; }
+  .card p { margin:.35em 0 .7em; }
+  .tag { display:inline-block; font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--acc); font-weight:700; margin-right:6px; }
+  a { color: var(--acc); }
+  code { background:#8881; padding:1px 5px; border-radius:4px; font-size:.9em; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
+  .btn { display:inline-block; border:1px solid var(--acc); color:var(--acc); text-decoration:none; padding:6px 12px; border-radius:8px; font-size:.9rem; }
+  ul.links { padding-left: 18px; }
+  footer { margin-top:32px; font-size:.85rem; color:#667; border-top:1px solid var(--bd); padding-top:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>OMNEX</h1>
+  <p class="sub">Small-business websites, audits and automations that actually run. Python standard library, tested, no dependencies.</p>
+
+  <div class="card">
+    <span class="tag">Portfolio 1</span>
+    <h2>Site Audit</h2>
+    <p>Point it at one URL. Get a scored 0–100 report: title/meta, mobile viewport, headings, image alt text, form labels, canonical, structured data, response time, payload weight, third-party scripts — with a concrete fix for each finding. Markdown + JSON.</p>
+    <div class="row">
+      <a class="btn" href="site-audit/sample-report.md">Read a real sample audit</a>
+      <a class="btn" href="site-audit/site_audit.py">Source</a>
+      <a class="btn" href="site-audit/README.md">README</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">Portfolio 2</span>
+    <h2>Lead Radar</h2>
+    <p>Feed it a JSON list of public job or lead listings. It dedupes by normalised URL and title+company, scores every row by keyword fit and freshness, and emits a ranked Markdown report, CSV and JSON.</p>
+    <div class="row">
+      <a class="btn" href="lead-radar/sample-report.md">Sample report</a>
+      <a class="btn" href="lead-radar/lead_radar.py">Source</a>
+      <a class="btn" href="lead-radar/README.md">README</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">Portfolio 3</span>
+    <h2>CSV Doctor</h2>
+    <p>Profile a messy CSV — duplicate rows, blank cells, stray whitespace, invalid email shapes, currency stored as text — then optionally apply only the safe deterministic fixes and report exactly what changed, before and after.</p>
+    <div class="row">
+      <a class="btn" href="csv-doctor/sample-report.md">Sample report</a>
+      <a class="btn" href="csv-doctor/sample-clean.csv">Sample cleaned CSV</a>
+      <a class="btn" href="csv-doctor/csv_doctor.py">Source</a>
+      <a class="btn" href="csv-doctor/README.md">README</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Services &amp; pricing</h2>
+    <p>Opening packages: Audit Express <strong>$99</strong> · Landing Page Fix <strong>$199</strong> · Landing Page Build <strong>$299</strong> · Lead Form Automation <strong>$249</strong> · Data Cleanup <strong>$149</strong> · Custom Scraper <strong>$399</strong> · QA/Browser Automation <strong>$349</strong> · AI Assistant setup <strong>$699</strong> · Care Plan <strong>$249/mo</strong>.</p>
+    <div class="row">
+      <a class="btn" href="services.md">Services</a>
+      <a class="btn" href="pricing.md">Pricing logic</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>How to start</h2>
+    <ul class="links">
+      <li>Free: a one-page audit or layout outline for your business (no cost, ~20 minutes).</li>
+      <li>Then a fixed-price package if it's useful. 50% upfront, 50% on delivery. One revision round included.</li>
+    </ul>
+  </div>
+
+  <footer>Portfolio samples are real tool output. No guarantees of rankings, sales or income — the deliverables are files and systems you own. Contact: [operator contact to be added before outreach].</footer>
+</main>
+</body>
+</html>
