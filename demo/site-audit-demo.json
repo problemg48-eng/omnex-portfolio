@@ -1,0 +1,79 @@
+{
+  "url": "https://maiwanki.webflow.io/",
+  "final_url": "https://maiwanki.webflow.io/",
+  "status": 200,
+  "ok": true,
+  "error": "",
+  "elapsed_ms": 81,
+  "bytes_decoded": 32522,
+  "score": 90,
+  "grade": "A",
+  "page": {
+    "title": "maiwanki - Say goodbye to laundry chores!",
+    "meta_description": "Your on-demand pick up and delivery laundry service in Kano. Fast, convenient, and reliable 24/7",
+    "viewport": "width=device-width, initial-scale=1",
+    "lang": "",
+    "canonical": "",
+    "h1": [
+      "Say goodbye to laundry chores!"
+    ],
+    "h2_count": 4,
+    "images_total": 28,
+    "images_missing_alt": 7,
+    "links_internal": 1,
+    "links_external": 6,
+    "links_empty_text": 3,
+    "forms": 0,
+    "inputs_total": 0,
+    "inputs_without_label": 0,
+    "jsonld_count": 0,
+    "og_title": true,
+    "og_image": true,
+    "scripts": 8,
+    "inline_styles": 0,
+    "iframes": 0,
+    "has_noscript_fallback": false
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "area": "Accessibility",
+      "code": "no_lang",
+      "message": "<html> has no lang attribute.",
+      "fix": "Set <html lang=\"en\"> (or the real language).",
+      "points_lost": 2
+    },
+    {
+      "severity": "low",
+      "area": "SEO",
+      "code": "no_canonical",
+      "message": "No canonical link.",
+      "fix": "Add <link rel=\"canonical\" href=\"https://\u2026\"> with the preferred URL.",
+      "points_lost": 2
+    },
+    {
+      "severity": "low",
+      "area": "Accessibility",
+      "code": "images_missing_alt",
+      "message": "7 of 28 images have no/empty alt text.",
+      "fix": "Write concise alt text for meaningful images; alt=\"\" for decoration.",
+      "points_lost": 2
+    },
+    {
+      "severity": "low",
+      "area": "Accessibility",
+      "code": "empty_link_text",
+      "message": "3 links have no visible text and no aria-label.",
+      "fix": "Add aria-label on icon-only links.",
+      "points_lost": 2
+    },
+    {
+      "severity": "low",
+      "area": "SEO",
+      "code": "no_structured_data",
+      "message": "No valid JSON-LD structured data.",
+      "fix": "Add LocalBusiness/Service schema (name, phone, area, hours).",
+      "points_lost": 2
+    }
+  ]
+}

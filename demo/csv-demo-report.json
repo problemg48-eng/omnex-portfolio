@@ -1,0 +1,205 @@
+{
+  "source": "csv-doctor/fixtures/dirty-clients.csv",
+  "rows": 11,
+  "columns": 7,
+  "duplicate_rows": 1,
+  "empty_rows": 1,
+  "header_map": {
+    "Name": "name",
+    "Monthly Fee": "monthly_fee"
+  },
+  "columns_profile": [
+    {
+      "name": "name",
+      "renamed_from": "Name",
+      "total": 11,
+      "blanks": 1,
+      "unique": 6,
+      "whitespace_issues": 3,
+      "sample_values": [
+        "Adaobi  Okafor",
+        "Adaobi  Okafor",
+        "Chinedu Eze"
+      ],
+      "kind": "text",
+      "invalid_emails": 0,
+      "mixed_case_emails": 0
+    },
+    {
+      "name": "email",
+      "renamed_from": "",
+      "total": 11,
+      "blanks": 1,
+      "unique": 8,
+      "whitespace_issues": 0,
+      "sample_values": [
+        "ADAOBI.OKAFOR@EXAMPLE.COM",
+        "adaobi.okafor@example.com",
+        "chinedu.eze@example"
+      ],
+      "kind": "email",
+      "invalid_emails": 1,
+      "mixed_case_emails": 2
+    },
+    {
+      "name": "phone",
+      "renamed_from": "",
+      "total": 11,
+      "blanks": 1,
+      "unique": 6,
+      "whitespace_issues": 0,
+      "sample_values": [
+        "+234 801 555 0101",
+        "+234 801 555 0101",
+        "0801-555-0102"
+      ],
+      "kind": "text",
+      "invalid_emails": 0,
+      "mixed_case_emails": 0
+    },
+    {
+      "name": "plan",
+      "renamed_from": "",
+      "total": 11,
+      "blanks": 2,
+      "unique": 2,
+      "whitespace_issues": 0,
+      "sample_values": [
+        "Premium",
+        "Premium",
+        "Basic"
+      ],
+      "kind": "text",
+      "invalid_emails": 0,
+      "mixed_case_emails": 0
+    },
+    {
+      "name": "monthly_fee",
+      "renamed_from": "Monthly Fee",
+      "total": 11,
+      "blanks": 2,
+      "unique": 2,
+      "whitespace_issues": 0,
+      "sample_values": [
+        "$1,200.50",
+        "$1,200.50",
+        "$500"
+      ],
+      "kind": "money",
+      "invalid_emails": 0,
+      "mixed_case_emails": 0
+    },
+    {
+      "name": "city",
+      "renamed_from": "",
+      "total": 11,
+      "blanks": 3,
+      "unique": 4,
+      "whitespace_issues": 0,
+      "sample_values": [
+        "Lagos",
+        "Lagos",
+        "Abuja"
+      ],
+      "kind": "text",
+      "invalid_emails": 0,
+      "mixed_case_emails": 0
+    },
+    {
+      "name": "notes",
+      "renamed_from": "",
+      "total": 11,
+      "blanks": 4,
+      "unique": 4,
+      "whitespace_issues": 0,
+      "sample_values": [
+        "ok",
+        "ok",
+        "invalid email shape"
+      ],
+      "kind": "text",
+      "invalid_emails": 0,
+      "mixed_case_emails": 0
+    }
+  ],
+  "issues": [
+    {
+      "severity": "high",
+      "area": "Duplicates",
+      "code": "duplicate_rows",
+      "message": "1 exact duplicate row(s) after trimming invisible whitespace.",
+      "count": 1,
+      "fix": "Drop duplicates before analysis or import."
+    },
+    {
+      "severity": "high",
+      "area": "Data quality",
+      "code": "invalid_email",
+      "message": "Column 'email' has 1 value(s) that are not valid email shapes.",
+      "count": 1,
+      "fix": "Verify against source; remove or correct."
+    },
+    {
+      "severity": "medium",
+      "area": "Completeness",
+      "code": "high_blanks",
+      "message": "Column 'notes' is blank in 4/11 rows.",
+      "count": 4,
+      "fix": "Decide if optional; fill from source or drop the column."
+    },
+    {
+      "severity": "medium",
+      "area": "Completeness",
+      "code": "high_blanks",
+      "message": "Column 'city' is blank in 3/11 rows.",
+      "count": 3,
+      "fix": "Decide if optional; fill from source or drop the column."
+    },
+    {
+      "severity": "medium",
+      "area": "Rows",
+      "code": "empty_rows",
+      "message": "1 completely empty row(s).",
+      "count": 1,
+      "fix": "Delete empty rows."
+    },
+    {
+      "severity": "low",
+      "area": "Formatting",
+      "code": "money_as_text",
+      "message": "Column 'monthly_fee' looks numeric but carries currency symbols/commas.",
+      "count": 9,
+      "fix": "Store numeric in a number field or strip symbols consistently."
+    },
+    {
+      "severity": "low",
+      "area": "Formatting",
+      "code": "whitespace",
+      "message": "Column 'name' has 3 value(s) with stray/extra spaces.",
+      "count": 3,
+      "fix": "Trim and collapse internal spaces."
+    },
+    {
+      "severity": "low",
+      "area": "Schema",
+      "code": "header_normalised",
+      "message": "Some column names have spaces/case/symbols.",
+      "count": 2,
+      "fix": "Rename to snake_case for reliable imports and API mapping."
+    },
+    {
+      "severity": "low",
+      "area": "Data quality",
+      "code": "email_case",
+      "message": "Column 'email' has 2 mixed-case email(s).",
+      "count": 2,
+      "fix": "Lowercase emails for matching/dedupe."
+    }
+  ],
+  "clean": {
+    "dropped_duplicates": 2,
+    "dropped_empty_rows": 1,
+    "rows_before": 11,
+    "rows_after": 8
+  }
+}

@@ -1,16 +1,17 @@
 # OMNEX — Service Portfolio & Price Card (first-client launch)
 
-Operator-owned freelance services, built and evidenced by the three working portfolio projects in `../portfolio/`. Prices are deliberate opening quotes in **USD**, set from typical marketplace ranges for a newer freelancer with a working portfolio — they are a pricing plan, not a promise of income. Nothing on this page has been sent to a client.
+Operator-owned freelance services, evidenced by five tested portfolio projects (Site Audit, Lead Radar, CSV Doctor, AI Inbox Triage, Sheet Sync). Prices are deliberate opening quotes in **USD**, set from typical marketplace ranges for a newer freelancer with a working portfolio — they are a pricing plan, not a promise of income. Nothing on this page has been sent to a client.
 
 ## What can be delivered now (working artifacts, not slides)
 
 1. **Site Audit + Fix List** — one URL, real fetch, scored 0–100, Markdown/JSON report: title/meta, viewport/mobile, headings, alt text, labels, canonical, structured data, response time, HTML weight, scripts.  
    Evidence: `portfolio/site-audit/` (tests + a live audit of `maiwanki.webflow.io` scoring 85/100 with 6 findings).
 2. **Lead Radar** — rank a pile of public listings/leads by keyword fit + recency, dedupe by normalised URL and title+company, output Markdown/CSV/JSON.  
-   Evidence: `portfolio/lead-radar/` (tests + sample report).
+   Evidence: `lead-radar/` (tests + sample report).
 3. **CSV Doctor** — profile a messy spreadsheet, flag duplicates/blanks/whitespace/invalid emails/money-as-text, apply only safe deterministic fixes, report before/after.  
    Evidence: `portfolio/csv-doctor/` (tests + sample report + cleaned CSV).
-4. **Browser / inbox / workflow automation** — the same tools used to build OMNEX's Gmail Operator plugin (5 MCP tools driving a signed-in inbox with explicit-confirmation send) and daily automated reporting. Expanded to clients as: landing-page/lead-form automations, scraper pipelines on public data, QA checks.
+4. **AI Inbox Triage** — classify incoming customer messages (quote / booking / support / general / spam), extract emails/phones/amounts and draft a short reply; offline rules by default, optional OpenAI-compatible pass with fallback. Evidence: `ai-inbox-triage/` (8/8 tests + sample output).
+5. **Sheet Sync** — form submissions → clean CSV + rejected-rows report + daily digest. Evidence: `sheet-sync/` (5/5 tests + sample output).
 
 ## Packages
 
@@ -24,8 +25,7 @@ Operator-owned freelance services, built and evidenced by the three working port
 | 6 | **Custom Scraper / Data Pipeline** | One public, ToS-compliant source (or API): fetch, dedupe, score/filter, scheduled export to CSV/JSON/report; documented + tested | **$399** | 5–8 business days |
 | 7 | **Workflow Automation (n8n-style)** | One workflow connecting 2–3 tools (e.g. form → sheet → email/CRM), error notification, handover notes | **$399** | 5–8 business days |
 | 8 | **QA / Browser Automation** | 1 scripted user flow verified in a real browser with screenshot/trace evidence; rerunnable test script | **$349** | 4–7 business days |
-| 9 | **AI Assistant / Document Q&A Setup** | Self-hosted assistant (Dify/Open-WebUI or equivalent) on operator's or client's hardware, 1 document source connected, access + backup notes | **$699** | 7–10 business days |
-| 10 | **Care Plan (monthly)** | Up to 4 hours/month of fixes/monitoring/report refresh on work above; priority replies | **$249/mo** | ongoing |
+| 9 | **Care Plan (monthly)** | Up to 4 hours/month of fixes/monitoring/report refresh on work above; priority replies | **$249/mo** | ongoing |
 
 ### Rate card (for custom scopes)
 
@@ -58,6 +58,9 @@ Operator-owned freelance services, built and evidenced by the three working port
 - AI setup work is on documents the client has the right to use; model/API costs are the client's.
 - If a job needs a licence or technology the operator has not worked with (e.g., Rails or Kotlin at senior level), say so and decline or quote a trial task instead.
 
-## Portfolio links (publish these before outreach)
+## Portfolio links (live)
 
-Currently local paths only — before any message goes out, host the three project READMEs and sample reports (e.g., a GitHub repo or a one-page site) and fill the `[Portfolio URL]` placeholders in the outreach drafts and proposals.
+- Portfolio: https://problemg48-eng.github.io/omnex-portfolio/
+- Source: https://github.com/problemg48-eng/omnex-portfolio
+- Demo outputs: `demo/` folder linked from the portfolio page (all produced by real runs).
+- Contact route: GitHub issues on the repo until the operator publishes a business email.

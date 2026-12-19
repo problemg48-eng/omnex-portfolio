@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "label": "quote",
+    "confidence": 0.95,
+    "source": "rules",
+    "extracted": {
+      "emails": [],
+      "phones": [
+        "0803 123 4567"
+      ],
+      "amounts": []
+    },
+    "draft_reply": "Thanks for reaching out — happy to quote. Could you confirm the scope (what needs doing, volume, and timeline)? I'll send a fixed price the same day."
+  },
+  {
+    "id": "2",
+    "label": "booking",
+    "confidence": 0.95,
+    "source": "rules",
+    "extracted": {
+      "emails": [
+        "test@example.com"
+      ],
+      "phones": [],
+      "amounts": []
+    },
+    "draft_reply": "Thanks for your message — I can book you in. Which two dates and times suit you? I'll confirm the slot and send details."
+  },
+  {
+    "id": "3",
+    "label": "support",
+    "confidence": 0.95,
+    "source": "rules",
+    "extracted": {
+      "emails": [],
+      "phones": [],
+      "amounts": []
+    },
+    "draft_reply": "Sorry about the trouble — please share the exact error and a screenshot if possible, and I'll look right away."
+  },
+  {
+    "id": "4",
+    "label": "general",
+    "confidence": 0.35,
+    "source": "rules",
+    "extracted": {
+      "emails": [],
+      "phones": [],
+      "amounts": []
+    },
+    "draft_reply": "Thanks for getting in touch — could you tell me a little more about what you need so I can point you to the right next step?"
+  },
+  {
+    "id": "5",
+    "label": "spam",
+    "confidence": 0.9,
+    "source": "rules",
+    "extracted": {
+      "emails": [],
+      "phones": [],
+      "amounts": []
+    },
+    "draft_reply": ""
+  }
+]

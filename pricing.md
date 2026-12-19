@@ -21,7 +21,6 @@ All figures USD. These are **opening quotes**, not achieved revenue. Ledger at t
 | Custom Scraper / Pipeline | $399 | 6–10 h (source review/ToS, parser, dedupe, schedule, docs) | ~$40–66/h |
 | Workflow Automation (2–3 tools) | $399 | 6–9 h (map flow, credentials, error handling, test, handover) | ~$44–66/h |
 | QA / Browser Automation flow | $349 | 5–8 h (script flow, evidence, reruns doc) | ~$44–70/h |
-| AI Assistant / Doc Q&A setup | $699 | 12–16 h (host, configure, ingest, access, backup doc) | ~$44–58/h |
 | Care Plan | $249/mo | up to 4 h/mo | ~$62/h cap |
 
 The implied rates sit above the $30/h quick-fix floor and below the $60–80/h typical mid-level freelance ceiling, in line with a first-client strategy: easy "yes" on the $99 entry, healthy margin on packages.
@@ -50,5 +49,6 @@ One client who moves from audit → build → care plan is worth **$99 + $299 + 
 - No unpaid work beyond the free one-page outline/audit summary (time-boxed to ~20 minutes).
 - 50% upfront on fixed-scope packages; final 50% before handover files. For the first client, a 25% starter is acceptable only after a paid trial task if trust is low.
 - No refunds after final delivery handover except for an agreed rework round (one revision included).
+- AI assistant setup is not offered until a tested demo exists.
 - Client supplies photos/copy or pays for content; avoid scope creep on "quick changes" — log change requests against Care Plan hours or hourly rate.
 - Taxes and payout-rail fees are the operator's responsibility; the operator confirms the payout rail before the first invoice.
