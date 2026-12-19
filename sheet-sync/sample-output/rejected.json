@@ -1,0 +1,26 @@
+[
+  {
+    "row": 5,
+    "errors": [
+      "missing name"
+    ],
+    "raw": {
+      "name": "",
+      "contact": "missing@example.com",
+      "service": "cleaning",
+      "area": "Surulere"
+    }
+  },
+  {
+    "row": 6,
+    "errors": [
+      "contact is neither an email nor a phone number"
+    ],
+    "raw": {
+      "name": "Bad Contact",
+      "contact": "not-a-contact",
+      "service": "cleaning",
+      "area": "Yaba"
+    }
+  }
+]

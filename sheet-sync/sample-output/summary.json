@@ -1,0 +1,7 @@
+{
+  "rows_in": 6,
+  "clean": 3,
+  "duplicates_skipped": 1,
+  "rejected": 2,
+  "out_dir": "sheet-sync/sample-output"
+}

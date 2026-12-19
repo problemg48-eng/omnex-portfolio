@@ -1,0 +1,12 @@
+Daily enquiry digest — 2026-12-19
+
+New enquiries: 3 | Duplicates skipped: 1 | Rejected: 2
+
+- deep cleaning: 1
+- rug washing: 1
+- fumigation: 1
+
+Latest 10:
+- 2026-12-19 Ada Obi · deep cleaning · 08031234567
+- 2026-12-19 Tom Eze · rug washing · tom@example.com
+- 2026-12-19 Femi Ade · fumigation · +2348035550100
